@@ -2,9 +2,10 @@
 
 | No.| Ventajas                                                  | Desventajas                                                                 |
 | ---|-----------------------------------------------------------| ----------------------------------------------------------------------------|
-|1|Es fácil de configurar, permitiendo la adaptación de prueba de los diferentes escenarios|Se los resultados se deben interpretar de acuerdo a la percepción del ingeniero autormatizador.|
-|2|||
-|3|||
+|1|Es fácil de configurar, permitiendo la adaptación de prueba de los diferentes escenarios en el menor tiempo posible. |Se los resultados se deben interpretar de acuerdo a la percepción del ingeniero autormatizador.|
+|2|Permite configurar con facilidad escenarios detallados en tamaño y posición.|No se tiene la posibilidad de tener informes detallados, solo comparación de imagenes.|
+|3|Es una librería con una alta documentación en la red y es gratuita.| Se requiere de implementación de código para tener informes más complejos.||
+|4| Es liviana y consume poco recurso computacional. |
 
 
 ## BACKSTOPJS
