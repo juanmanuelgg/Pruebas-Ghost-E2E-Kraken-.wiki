@@ -11,3 +11,4 @@
 | ---|-----------------------------------------------------------| ----------------------------------------------------------------------------|
 |1|Permite la configuración de escenarios de pruebas y la definición de viewports| Es más difícil de configurar respecto a Resemble, lo cual requiere más tiempo para su entendimiento y configuración.|
 |2| Es una herramienta potente , permitiendo capturas de pantalla y la identificación de diferencias visuales difíciles de identificar con el ojo humano.|Puede generar falsos positivos en caso de realizar cambios en el diseño o contenido, en caso que no estén actualizados los escenarios. |
+|3|Permite contar con informes interactivos facilitando la gestión de regresiones visuales |
