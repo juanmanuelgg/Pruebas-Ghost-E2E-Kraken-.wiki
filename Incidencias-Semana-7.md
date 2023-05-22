@@ -8,4 +8,4 @@
 |  5  | Cambio de contraseña                  | No es una contraseña segura, porque permite crearla de solo letras, sin números ni caracteres especiales. | 
 |  6  | Recuperar contraseña                  | En ocasiones se queda en un bucle  cuando se solicita el cambio de contraseña.                       |   
 |  7  | Recuperar contraseña                  | Al tratar recuperar contraseña de un correo no creado, saca el mensaje "Too many attempts try again in an hour" |      
-| 8   | Crear un tag sin título               | Al crear un tag lo permite crear sin título.                                                           |                                                                           
+                                                       |                                                                           
