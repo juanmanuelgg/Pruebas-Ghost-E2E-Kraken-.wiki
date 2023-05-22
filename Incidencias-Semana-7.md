@@ -11,4 +11,5 @@
 | 8   | Editar email de perfil                | Deja modificar el email del perfil, esto no debería permitirse, porque deja al usuario sin acceso.|
 | 9   | Crear Página                          | Al crear una página no deja guardar con un título superior a 500 caracteres, pero el textarea no debería deja tipear más caracteres de los permitidos. |
 | 10  | Crear Página                          | Las páginas se crean sin título. A percepción personal considero el título de la página como campo requerido|
-| 11  | Crear Página                          | Los títulos no deberían repetirse en las páginas                                                       |                                                                                                                                
+| 11  | Crear Página                          | Los títulos no deberían repetirse en las páginas                                                       |   
+| 12  | Crear Página                          |  Permite crear páginas con título y detalle vacío |                                                                                                                             
