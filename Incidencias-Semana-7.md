@@ -5,4 +5,5 @@
 |  2  | Edición de titulo de Post             |  Permite todo tipo de carácter, al igual que solo números y de 1 solo dígito.                        |  
 |  3  | Editar título  y detalle  de Post     | Se inyectó por faker 500 caracteres del alfabeto, no lo guardó, pero no muestra alerta al usuario.   |  
 |  4  | Editar Perfil  de usuario             | Permite editar perfila con un solo carácter.                                                         | 
-|  5  | Cambio de contraseña                  | No es una contraseña segura, porque permite crearla de solo letras, sin números ni caracteres especiales. |                                                                         
+|  5  | Cambio de contraseña                  | No es una contraseña segura, porque permite crearla de solo letras, sin números ni caracteres especiales. | 
+|  6  | Recuperar contraseña                  | Se queda en un bucle  cuando se solicita el cambio de contraseña.                                     |                                                                        
