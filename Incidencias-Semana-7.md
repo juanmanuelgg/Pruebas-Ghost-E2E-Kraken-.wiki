@@ -9,4 +9,4 @@
 |  6  | Recuperar contraseña                  | En ocasiones se queda en un bucle  cuando se solicita el cambio de contraseña.                       |   
 |  7  | Recuperar contraseña                  | Al tratar recuperar contraseña de un correo no creado, saca el mensaje "Too many attempts try again in an hour" |   
 | 8   | Editar email de perfil                | Deja modificar el email del perfil, esto no debería permitirse, porque deja al usuario sin acceso.|
-                                                                                                                                
+| 9   | Crear Página                          | Al crear una página no deja guardar con un título superior a 500 caracteres, pero el textarea no debería deja tipear más caracteres de los permitidos. |                                                                                                                                
