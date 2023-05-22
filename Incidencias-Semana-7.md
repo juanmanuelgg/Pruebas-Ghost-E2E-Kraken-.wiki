@@ -3,4 +3,5 @@
 |-----|---------------------------------------|------------------------------------------------------------------------------------------------------|
 |  1  | Edición de titulo de Post             |  Permite modificar el título del Post con data vacía.                                                |  
 |  2  | Edición de titulo de Post             |  Permite todo tipo de carácter, al igual que solo números y de 1 solo dígito.                        |  
-|  3  | Editar título  y detalle  de Post     | Se inyectó por faker 500 caracteres del alfabeto, no lo guardó, pero no muestra alerta al usuario.   |                                                                                                                                      
+|  3  | Editar título  y detalle  de Post     | Se inyectó por faker 500 caracteres del alfabeto, no lo guardó, pero no muestra alerta al usuario.   |  
+|  4  | Editar Perfil  de usuario             | Permite editar perfila con un solo carácter.                                                         |                                                                            
